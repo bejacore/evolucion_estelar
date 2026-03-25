@@ -14,3 +14,6 @@ echo "Base de datos construida.\n\n"
 echo "Generando Diagrama Hertzsprung-Russell...\n"
 python3 analisis_visual.py
 echo "Imagen resultado.png generada correctamente.\n\n"
+
+echo "¡Melo!, pipeline ejecutado exitosamente"
+echo "Revisa el diagrama resultado.png."
