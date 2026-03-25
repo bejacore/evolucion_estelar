@@ -13,7 +13,9 @@ Los datos crudos de Gaia proporcionan parámetros observables. Para construir el
 Diagrama HR, convertimos las magnitudes aparentes en absolutas utilizando el 
 módulo de la distancia. Dado que el paralaje ($\pi$) está medido en milisegundos 
 de arco (mas), la distancia ($d$) en parsecs y la Magnitud Absoluta ($M_G$) se 
-derivan de la siguiente manera: $$d = \frac{1000}{\pi}$$
+derivan de la siguiente manera: 
+
+$$d = \frac{1000}{\pi}$$
 
 $$M_G = m_G - 5 \log_{10}(d) + 5$$
 
